@@ -1,0 +1,22 @@
+[package]
+name = "pc98-video"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["The pc98kit Authors"]
+description = "Pure Rust, zero-dependency, no_std model of NEC PC-98 video silicon: uPD7220 GDC, 4-plane VRAM, GRCG, EGC, Analog 16-color & PEGC 256-color palettes, and 640x400 RGBA compositor"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JidouGhost-TL/pc98-video-rs"
+homepage = "https://github.com/JidouGhost-TL/pc98-video-rs"
+keywords = ["pc98", "upd7220", "grcg", "egc", "pegc"]
+categories = ["multimedia::images", "emulators", "no-std"]
+
+[dependencies]
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+
+[dev-dependencies]
